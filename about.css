@@ -53,3 +53,53 @@ p {
         font-size: 1em;
     }
 }
+     .navbar {
+    width: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+    background: rgba(255,255,255,0.18);
+    backdrop-filter: blur(12px) saturate(180%);
+    -webkit-backdrop-filter: blur(12px) saturate(180%);
+    border-bottom: 1.5px solid rgba(255,255,255,0.24);
+    box-shadow: 0 2px 12px 0 rgba(31,38,135,0.08);
+}
+
+.nav-container {
+    max-width: 900px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 32px;
+}
+
+.logo {
+    font-weight: 700;
+    font-size: 1.3em;
+    color: #2d2d2d;
+    letter-spacing: 1px;
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    gap: 24px;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-menu li a {
+    text-decoration: none;
+    color: #2d2d2d;
+    font-weight: 500;
+    font-size: 1em;
+    padding: 6px 16px;
+    border-radius: 8px;
+    transition: background 0.2s, color 0.2s;
+}
+
+.nav-menu li a:hover {
+    background: rgba(168,237,234,0.25);
+    color: #e75480;
+}
