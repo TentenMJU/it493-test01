@@ -19,6 +19,7 @@ body {
     text-align: center;
     color: #222;
     transition: box-shadow 0.3s;
+    width: 60%;
 }
 
 .container:hover {
